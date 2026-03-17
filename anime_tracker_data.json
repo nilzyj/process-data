@@ -1,0 +1,16 @@
+[
+  {
+    "name": "鬼灭之刃",
+    "media_type": "Anime",
+    "current_episode": 0,
+    "total_episodes": 12,
+    "status": "InProgress"
+  },
+  {
+    "name": "看理想圆桌",
+    "media_type": "TvSeries",
+    "current_episode": 2,
+    "total_episodes": 12,
+    "status": "InProgress"
+  }
+]
